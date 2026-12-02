@@ -11,7 +11,7 @@
     "version": "0.6.4",
     "sideEffects": false,
     "dependencies": {
-        "katex": "^0.16.25",
+        "katex": "^0.18.2",
         "mathjax": "^3.2.2",
         "object-hash": "^3.0.0"
     },
@@ -36,7 +36,13 @@
     "bin": {
         "gitbook-math": "./bin/gitbook-math.js"
     },
-    "files": ["dist", "bin", "css", "README.md", "CHANGELOG.md"],
+    "files": [
+        "dist",
+        "bin",
+        "css",
+        "README.md",
+        "CHANGELOG.md"
+    ],
     "publishConfig": {
         "access": "public",
         "registry": "https://registry.npmjs.org/"

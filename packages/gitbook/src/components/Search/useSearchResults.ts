@@ -1,4 +1,4 @@
-import { readStreamableValue } from 'ai/rsc';
+import { readStreamableValue } from '@ai-sdk/rsc';
 import React from 'react';
 
 import { assert } from 'ts-essentials';

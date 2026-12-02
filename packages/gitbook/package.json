@@ -33,7 +33,7 @@
         "@tailwindcss/container-queries": "^0.1.1",
         "@tusbar/cache-control": "^1.0.2",
         "@vercel/agent-readability": "^0.4.0",
-        "ai": "^4.3.16",
+        "ai": "5.0.52",
         "assert-never": "catalog:",
         "bidc": "catalog:",
         "classnames": "catalog:",
@@ -90,7 +90,8 @@
         "warn-once": "^0.1.1",
         "zod": "^4.6.7",
         "zod-to-json-schema": "^3.25.1",
-        "zustand": "^5.0.3"
+        "zustand": "^5.0.3",
+        "@ai-sdk/rsc": "1.0.52"
     },
     "devDependencies": {
         "@argos-ci/playwright": "^6.4.2",

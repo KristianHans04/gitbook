@@ -5,7 +5,7 @@ import { t, tString } from '@/intl/translate';
 import type { TranslationLanguage } from '@/intl/translations';
 import { tcls } from '@/lib/tailwind';
 import { Icon } from '@gitbook/icons';
-import { readStreamableValue } from 'ai/rsc';
+import { readStreamableValue } from '@ai-sdk/rsc';
 import React from 'react';
 
 import { AIResponseFeedback, AISearchIcon } from '../AIChat';

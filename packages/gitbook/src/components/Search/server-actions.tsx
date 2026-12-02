@@ -12,7 +12,7 @@ import type {
     SearchAIRecommendedQuestionStream,
     SiteInsightsSession,
 } from '@gitbook/api';
-import { createStreamableValue } from 'ai/rsc';
+import { createStreamableValue } from '@ai-sdk/rsc';
 import type * as React from 'react';
 
 import { throwIfDataError } from '@/lib/data';
